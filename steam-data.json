@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T09:27:47.397642+00:00",
+  "updated_at": "2026-12-10T09:59:11.502577+00:00",
   "steam_id": "76561199223848682",
   "games": {
     "254700": {
@@ -56,8 +56,8 @@
     "204450": {
       "appid": 204450,
       "name": "Call of Juarez: Gunslinger",
-      "owned": false,
-      "family_shared": true,
+      "owned": true,
+      "family_shared": false,
       "playtime_minutes": 73,
       "playtime_hours": 1.2,
       "achievements_unavailable": false,
