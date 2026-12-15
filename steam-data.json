@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T09:59:11.502577+00:00",
+  "updated_at": "2026-12-15T21:59:05.881322+00:00",
   "steam_id": "76561199223848682",
   "games": {
     "254700": {
@@ -60,15 +60,15 @@
       "family_shared": false,
       "playtime_minutes": 73,
       "playtime_hours": 1.2,
-      "achievements_unavailable": false,
-      "achievements_earned": 4,
-      "achievements_total": 26,
-      "player_achievements_total": 26,
-      "schema_achievements_total": 26,
-      "achievement_counts_match": true,
-      "dlc_scope_verified": true,
-      "achievement_percent": 15.4,
-      "error": null
+      "achievements_unavailable": true,
+      "achievements_earned": null,
+      "achievements_total": null,
+      "player_achievements_total": null,
+      "schema_achievements_total": null,
+      "achievement_counts_match": null,
+      "dlc_scope_verified": false,
+      "achievement_percent": null,
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
     },
     "1687950": {
       "appid": 1687950,
