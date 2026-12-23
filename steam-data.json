@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T13:51:33.309360+00:00",
+  "updated_at": "2026-12-23T14:56:52.283333+00:00",
   "steam_id": "76561199223848682",
   "games": {
     "254700": {
@@ -13,11 +13,11 @@
       "achievements_earned": 12,
       "achievements_total": 12,
       "player_achievements_total": 12,
-      "schema_achievements_total": 12,
-      "achievement_counts_match": true,
-      "dlc_scope_verified": true,
+      "schema_achievements_total": null,
+      "achievement_counts_match": null,
+      "dlc_scope_verified": false,
       "achievement_percent": 100.0,
-      "error": null
+      "error": "Steam schema total differs from verified reference: None vs 12"
     },
     "233290": {
       "appid": 233290,
